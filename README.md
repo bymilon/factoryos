@@ -1,4 +1,15 @@
-# FactoryOS [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+# FactoryOS
+
+[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![GitHub Repository](https://img.shields.io/badge/GitHub-factoryos-181717?logo=github)](https://github.com/bymilon/factoryos)
+[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-Donate-yellow.svg?style=flat&logo=buy-me-a-coffee)](https://buymeacoffee.com/milonspace)
+[![X Follow](https://img.shields.io/badge/Follow-%40milonspace-black.svg?style=flat&logo=x)](https://x.com/milonspace)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-milonai-0A66C2?logo=linkedin)](https://www.linkedin.com/in/milonai)
+[![Instagram](https://img.shields.io/badge/Instagram-%40withmilon-E4405F?logo=instagram&logoColor=white)](https://www.instagram.com/withmilon)
+[![Facebook](https://img.shields.io/badge/Facebook-%40withmilon-1877F2?logo=facebook&logoColor=white)](https://www.facebook.com/withmilon)
+[![Threads](https://img.shields.io/badge/Threads-%40withmilon-000000?logo=threads)](https://www.threads.net/@withmilon)
+
+![Editorial illustration of a software factory representing the FactoryOS workflow, where product intent flows through specifications, planning, task orchestration, AI coding teams, verification, and human approval before software is shipped.](https://lh3.googleusercontent.com/d/1gDK_VpmkPxM2LtIcNymT1gX96jBarDeN=s1280)
 
 **Intent in. Production out.**
 
@@ -12,7 +23,7 @@ FactoryOS is a reusable operating model, not a hosted product or framework.
 
 Repository: [github.com/bymilon/factoryos](https://github.com/bymilon/factoryos)
 
-Created by [Milon Biswas](https://www.linkedin.com/in/milonai) · [GitHub](https://github.com/bymilon) · [LinkedIn](https://www.linkedin.com/in/milonai) · [X](https://x.com/withmilon) · [Instagram](https://www.instagram.com/withmilon) · [Facebook](https://www.facebook.com/withmilon) · [Threads](https://www.threads.net/@withmilon)
+Created by [Milon Biswas](https://www.linkedin.com/in/milonai) · [GitHub](https://github.com/bymilon) · [LinkedIn](https://www.linkedin.com/in/milonai) · [X](https://x.com/milonspace) · [Instagram](https://www.instagram.com/withmilon) · [Facebook](https://www.facebook.com/withmilon) · [Threads](https://www.threads.net/@withmilon)
 
 ## Definition
 
@@ -316,17 +327,21 @@ FactoryOS is useful for:
 
 ## Sponsor And Creator
 
-FactoryOS was created by [Mosthofa Imran](https://www.linkedin.com/in/milonai).
+FactoryOS was created by [Milon Biswas](https://www.linkedin.com/in/milonai).
 
-Mosthofa is building reusable software factories for modern product engineering: small operating systems that make product intent, AI coding workflows, verification, and human approval easier to coordinate.
+Milon is a founder, enterprise AI product engineer, and forward deployed engineer building AI-agent-ready products and reusable software factories for modern product engineering.
+
+Focus areas: AI-native B2B SaaS, agentic AI, ARD, MCP, verification, and human approval systems.
 
 Project repository: [github.com/bymilon/factoryos](https://github.com/bymilon/factoryos)
+
+Support open-source development: [buymeacoffee.com/milonspace](https://buymeacoffee.com/milonspace)
 
 Follow:
 
 - GitHub: [github.com/bymilon](https://github.com/bymilon)
 - LinkedIn: [linkedin.com/in/milonai](https://www.linkedin.com/in/milonai)
-- X: [x.com/withmilon](https://x.com/withmilon)
+- X: [x.com/milonspace](https://x.com/milonspace)
 - Instagram: [instagram.com/withmilon](https://www.instagram.com/withmilon)
 - Facebook: [facebook.com/withmilon](https://www.facebook.com/withmilon)
 - Threads: [threads.net/@withmilon](https://www.threads.net/@withmilon)
