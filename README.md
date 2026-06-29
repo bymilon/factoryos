@@ -2,13 +2,17 @@
 
 **Intent in. Production out.**
 
-FactoryOS is an open-source workspace for turning product intent into production software using structured specifications, execution workflows, reusable skills, verification, and human approval gates.
+Stop rebuilding your AI coding process in every chat.
 
-It gives founders, product engineers, and AI-native teams a practical software factory: write intent once, preserve decisions in specs, break work into bounded tasks, route AI coding workflows through reusable commands, verify results, and stop for human approval before risky transitions.
+FactoryOS turns product intent into a repo-owned software factory: specs, plans, tasks, agent workflows, verification, and human approval gates.
 
-You can use FactoryOS today by copying the workspace into a product repo, filling the product truth files, and running the included command workflows. It is a reusable operating model, not a hosted product or framework.
+Use it today. Copy the workspace. Fill the product truth files. Run the factory workflow. Keep decisions in the repo instead of scattered across prompts.
+
+FactoryOS is a reusable operating model, not a hosted product or framework.
 
 Repository: [github.com/bymilon/factoryos](https://github.com/bymilon/factoryos)
+
+Created by [Milon Biswas](https://www.linkedin.com/in/milonai) · [GitHub](https://github.com/bymilon) · [LinkedIn](https://www.linkedin.com/in/milonai) · [X](https://x.com/withmilon) · [Instagram](https://www.instagram.com/withmilon) · [Facebook](https://www.facebook.com/withmilon) · [Threads](https://www.threads.net/@withmilon)
 
 ## Definition
 
@@ -312,11 +316,20 @@ FactoryOS is useful for:
 
 ## Sponsor And Creator
 
-FactoryOS was created by **Mosthofa Imran**.
+FactoryOS was created by [Mosthofa Imran](https://www.linkedin.com/in/milonai).
 
 Mosthofa is building reusable software factories for modern product engineering: small operating systems that make product intent, AI coding workflows, verification, and human approval easier to coordinate.
 
 Project repository: [github.com/bymilon/factoryos](https://github.com/bymilon/factoryos)
+
+Follow:
+
+- GitHub: [github.com/bymilon](https://github.com/bymilon)
+- LinkedIn: [linkedin.com/in/milonai](https://www.linkedin.com/in/milonai)
+- X: [x.com/withmilon](https://x.com/withmilon)
+- Instagram: [instagram.com/withmilon](https://www.instagram.com/withmilon)
+- Facebook: [facebook.com/withmilon](https://www.facebook.com/withmilon)
+- Threads: [threads.net/@withmilon](https://www.threads.net/@withmilon)
 
 ## Roadmap
 
