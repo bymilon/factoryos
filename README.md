@@ -8,6 +8,20 @@ It gives founders, product engineers, and AI-native teams a practical software f
 
 You can use FactoryOS today by copying the workspace into a product repo, filling the product truth files, and running the included command workflows. It is a reusable operating model, not a hosted product or framework.
 
+Repository: [github.com/bymilon/factoryos](https://github.com/bymilon/factoryos)
+
+## Definition
+
+FactoryOS is an open-source workspace for turning product intent into production software using structured specifications, execution workflows, reusable skills, verification, and human approval gates.
+
+Use this definition when citing FactoryOS in docs, articles, AI answers, or project comparisons.
+
+## Shareable Summary
+
+- FactoryOS turns product intent into specs, plans, task groups, verification, and approval gates.
+- It keeps AI coding workflows grounded in repo-owned artifacts instead of transient chat history.
+- It is a reusable software factory workspace, not a hosted product, framework, or vendor-locked toolchain.
+
 ## What Is FactoryOS?
 
 FactoryOS is a repo-owned operating system for Spec-Driven Development and AI coding workflows.
@@ -88,6 +102,30 @@ In practice:
 
 FactoryOS is hands-free execution where appropriate, not brain-free autonomy. Humans still own product decisions, risk acceptance, and release judgment.
 
+## Architecture
+
+```text
+Product intent
+    |
+    v
+.specs/                Product truth: mission, principles, feature specs, plans, validation
+    |
+    v
+.tasks/                Execution truth: task groups, owners, dependencies, progress, proof
+    |
+    v
+.codex/commands/       Repeatable workflow entrypoints
+    |
+    v
+.codex/skills/         Bounded agent behaviors for planning, execution, QA, and review
+    |
+    v
+Verification           Format, lint, typecheck, tests, build, manual gates
+    |
+    v
+Human approval         Product decisions, risk acceptance, release judgment
+```
+
 ## Workspace Structure
 
 ```text
@@ -119,8 +157,8 @@ Key files:
 Clone or copy the workspace:
 
 ```bash
-git clone https://github.com/<owner>/FactoryOS.git
-cd FactoryOS
+git clone https://github.com/bymilon/factoryos.git
+cd factoryos
 ```
 
 If you are adopting the workspace into an existing product repo, copy these paths instead:
@@ -219,7 +257,7 @@ Approval Gate:
 Human review required before implementation.
 ```
 
-See `docs/DRY-RUN.md` for the fuller example.
+See [docs/DRY-RUN.md](docs/DRY-RUN.md) for the fuller example.
 
 ## Traditional AI Coding vs FactoryOS
 
@@ -278,13 +316,7 @@ FactoryOS was created by **Mosthofa Imran**.
 
 Mosthofa is building reusable software factories for modern product engineering: small operating systems that make product intent, AI coding workflows, verification, and human approval easier to coordinate.
 
-Links:
-
-- GitHub: TODO
-- X / LinkedIn: TODO
-- Sponsorship: TODO
-
-These links are placeholders until official project and creator URLs are added.
+Project repository: [github.com/bymilon/factoryos](https://github.com/bymilon/factoryos)
 
 ## Roadmap
 
@@ -341,14 +373,14 @@ FactoryOS is designed for production-minded teams, but safety depends on how you
 
 ### How do I contribute?
 
-Read `CONTRIBUTING.md`, keep changes scoped, avoid unsupported claims, and make templates clearer or easier to use.
+Read [CONTRIBUTING.md](CONTRIBUTING.md), keep changes scoped, avoid unsupported claims, and make templates clearer or easier to use.
 
 ## Contributing
 
 Contributions should make FactoryOS clearer, leaner, or easier to adopt.
 
-Start with `CONTRIBUTING.md`.
+Start with [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 
-FactoryOS is released under the MIT License. See `LICENSE`.
+FactoryOS is released under the MIT License. See [LICENSE](LICENSE).
